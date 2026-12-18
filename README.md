@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/fcx11122/aether-spire-card-game/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/fcx11122/aether-spire-card-game/reward.svg)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-card-game-20261218-0000).
+
 # Aether Spire ✦
 
 A tiny **roguelike deckbuilder** card game in a single self-contained HTML file.
